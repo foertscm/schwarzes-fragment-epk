@@ -1,0 +1,56 @@
+.live-feedback__heading {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+.live-feedback__quotes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.live-feedback__quote {
+  min-width: 0;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 8px;
+  background: rgba(12, 12, 18, .75);
+  font-family: system-ui, sans-serif;
+  text-align: left;
+}
+
+.live-feedback__quote blockquote {
+  margin: 0;
+}
+
+.live-feedback__quote p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.live-feedback__quote figcaption {
+  margin-top: 12px;
+  color: #6fdde8;
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.live-feedback__translation {
+  margin: 0;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  .live-feedback__quotes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
